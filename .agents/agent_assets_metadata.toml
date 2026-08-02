@@ -1,0 +1,9 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "rJv4erpCIQL2qNgOla10-"
+uri = "file://site.zip"
+type = "unspecified"
+title = "AI Research & Report Writing Assistant"
+description = "Complete website — index.html, research.html, report.html, contact.html, css/style.css, js/script.js, README.md"
