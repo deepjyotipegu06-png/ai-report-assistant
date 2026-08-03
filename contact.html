@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<!--
+  AI Research and Report Writing Assistant
+  File: contact.html — Contact Page
+  Description: Contact form and basic contact information.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Get in touch with the AI Research and Report Writing Assistant team." />
+  <title>Contact | AI Report Assistant</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION BAR ===================== -->
+  <header>
+    <nav>
+      <a href="index.html" class="nav-brand">🔬 AI Report Assistant</a>
+
+      <button
+        id="hamburger"
+        class="hamburger"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="report.html">Sample Report</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- ==================== END NAVIGATION ====================== -->
+
+  <!-- ========================= MAIN ========================== -->
+  <main>
+
+    <h1 class="section-title">Contact Us</h1>
+    <p class="mb-1">
+      Have a question, suggestion, or need support? Fill in the form below
+      and we will get back to you as soon as possible.
+    </p>
+
+    <!-- ── Contact Information ── -->
+    <div class="contact-info">
+      <p>📧 <strong>Email:</strong> <a href="mailto:support@aireportassistant.com">support@aireportassistant.com</a></p>
+      <p>🌐 <strong>Website:</strong> <a href="index.html">AI Research &amp; Report Writing Assistant</a></p>
+      <p>🕐 <strong>Response Time:</strong> Within 24–48 business hours</p>
+    </div>
+
+    <!-- ── Contact Form ── -->
+    <div class="form-card">
+      <form id="contact-form" novalidate>
+
+        <!-- Field: Full Name -->
+        <div class="form-group">
+          <label for="name">Full Name <span style="color:#c0392b">*</span></label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="e.g. Jane Smith"
+            maxlength="80"
+          />
+          <!-- Inline error (shown by JS) -->
+          <span id="name-error" class="field-error"></span>
+        </div>
+
+        <!-- Field: Email Address -->
+        <div class="form-group">
+          <label for="email">Email Address <span style="color:#c0392b">*</span></label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="e.g. jane@example.com"
+            maxlength="120"
+          />
+          <span id="email-error" class="field-error"></span>
+        </div>
+
+        <!-- Field: Subject (optional) -->
+        <div class="form-group">
+          <label for="contact-subject">Subject</label>
+          <input
+            type="text"
+            id="contact-subject"
+            name="contact-subject"
+            placeholder="e.g. Report generation issue"
+            maxlength="120"
+          />
+        </div>
+
+        <!-- Field: Message -->
+        <div class="form-group">
+          <label for="message">Message <span style="color:#c0392b">*</span></label>
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Write your message here…"
+            maxlength="2000"
+          ></textarea>
+          <span id="message-error" class="field-error"></span>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="btn btn-primary">Send Message</button>
+
+      </form>
+
+      <!-- Success alert (shown by JS after successful submission) -->
+      <div id="contact-success" class="alert success" role="alert">
+        ✅ Thank you! Your message has been sent successfully. We will be in touch soon.
+      </div>
+
+      <!-- Error alert (shown by JS if submission fails) -->
+      <div id="contact-error" class="alert error" role="alert">
+        ❌ Something went wrong. Please try again or email us directly.
+      </div>
+    </div>
+    <!-- ── End Contact Form ── -->
+
+  </main>
+  <!-- ====================== END MAIN ========================= -->
+
+  <!-- ======================== FOOTER ========================= -->
+  <footer>
+    <p>
+      &copy; 2025 AI Research &amp; Report Writing Assistant &nbsp;|&nbsp;
+      Built with HTML, CSS &amp; JavaScript
+    </p>
+  </footer>
+  <!-- ====================== END FOOTER ======================= -->
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
